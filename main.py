@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """One Line Only: Your Cat's Honest Review of You — make.fun bounty entry.
 
-Writes a single 114-character line (tournament champion v03) to
+Writes a single 115-character line (tournament R2 champion r05) to
 /output/entry.txt. Deterministic: no randomness, no network, no input.
 """
 from pathlib import Path
 
-ENTRY = "Two stars. Dinner arrived four minutes late, so I knocked his glass off the table and billed him in purrs and tax."
+ENTRY = "My 3 a.m. zoomies cover twelve whole laps and one rug. He calls it noise; I call it rent he still owes me in sleep."
 
 def main() -> None:
     out = Path("/output/entry.txt")
